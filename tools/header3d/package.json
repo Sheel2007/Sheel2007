@@ -1,0 +1,12 @@
+{
+  "name": "header3d",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@fontsource/chakra-petch": "*",
+    "@fontsource/martian-mono": "*",
+    "esbuild": "*",
+    "puppeteer-core": "*",
+    "three": "0.187.0"
+  }
+}

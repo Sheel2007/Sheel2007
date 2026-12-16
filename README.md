@@ -1,5 +1,10 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Sheel Shah — machine learning, full-stack, hardware" width="900">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/header-light-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/header-dark-still.webp">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.webp">
+    <img src="./assets/header-dark.webp" alt="Sheel Shah, CS student: machine learning, full stack, hardware. A rotating 3D stage shows four projects: OrbitTerp, Autonomous EV, Home Board and World Cup Predictor." width="900">
+  </picture>
 </p>
 
 <p align="center">
